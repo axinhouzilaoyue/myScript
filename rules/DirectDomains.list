@@ -6,7 +6,8 @@
 DOMAIN-SUFFIX,711511.xyz
 DOMAIN,cdn.ldstatic.com
 # DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,installer.xiaomi.com # 小米安装软件
+# 小米安装软件
+DOMAIN-SUFFIX,installer.xiaomi.com
 DOMAIN-SUFFIX,northflank.com
 DOMAIN-SUFFIX,git.imee.me
 DOMAIN-SUFFIX,cloudapp.azure.com
