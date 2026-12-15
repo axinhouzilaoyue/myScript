@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,mail.711511.xyz
 
 # chatgpt下载
 DOMAIN-SUFFIX,persistent.oaistatic.com
+# claude code下载
+DOMAIN-SUFFIX,downloads.claude.ai
 
 # DOMAIN-SUFFIX,711511.xyz
 DOMAIN-SUFFIX,cloudflare.dev
