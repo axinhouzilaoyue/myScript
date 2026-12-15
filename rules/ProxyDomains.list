@@ -9,6 +9,9 @@ DOMAIN-SUFFIX,emby.711511.xyz
 DOMAIN-SUFFIX,openlist.711511.xyz
 DOMAIN-SUFFIX,mail.711511.xyz
 
+# chatgpt下载
+DOMAIN-SUFFIX,persistent.oaistatic.com
+
 # DOMAIN-SUFFIX,711511.xyz
 DOMAIN-SUFFIX,cloudflare.dev
 DOMAIN-SUFFIX,dockerproxy.net
